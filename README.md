@@ -2,7 +2,7 @@
 
 # git-ai-lens
 
-**How much of your repo was written by AI coding agents — and how much of it actually survived 14 days?**
+**How much of your repo was written by AI coding agents, and how much of it actually survived 14 days?**
 
 Zero dependencies · Zero API keys · 100% local Git forensics · Portable Agent Skill
 
@@ -26,13 +26,13 @@ Zero dependencies · Zero API keys · 100% local Git forensics · Portable Agent
 
 ## Why `git-ai-lens`?
 
-AI coding agents can generate thousands of lines in minutes — but **lines generated** is a vanity metric. What matters is **how much of that code survives real development**.
+AI coding agents can generate thousands of lines in minutes, but **lines generated** is a vanity metric. What matters is **how much of that code survives real development**.
 
 `git-ai-lens` analyzes your local Git history in milliseconds and answers three concrete questions:
 
-- **Multi-Agent Attribution** — Breaks down commits and lines across **Claude Code, Cursor, GitHub Copilot, OpenAI Codex, Gemini CLI, Aider, Devin, and Windsurf** from verified Git metadata.
-- **N-Day Code Survival Rate** — Compares what percentage of AI-authored lines vs. human-authored lines are *not* rewritten or deleted within 14 days (configurable via `--survival-days`).
-- **AI Thrash Hotspots** — Flags files caught in repeated 48-hour AI rework loops so you know exactly where to tighten tests, specs, or `AGENTS.md` instructions.
+- **Multi-Agent Attribution**: Breaks down commits and lines across **Claude Code, Cursor, GitHub Copilot, OpenAI Codex, Gemini CLI, Aider, Devin, and Windsurf** from verified Git metadata.
+- **N-Day Code Survival Rate**: Compares what percentage of AI-authored lines vs. human-authored lines are *not* rewritten or deleted within 14 days (configurable via `--survival-days`).
+- **AI Thrash Hotspots**: Flags files caught in repeated 48-hour AI rework loops so you know exactly where to tighten tests, specs, or `AGENTS.md` instructions.
 
 <p align="center">
   <img src="assets/demo-terminal.svg" alt="git-ai-lens terminal output preview" width="760" />
@@ -54,6 +54,13 @@ python -m git_ai_lens /path/to/your/repo
 # 3. Export a README SVG card + self-contained interactive HTML report
 python -m git_ai_lens /path/to/your/repo --since "90 days ago" --svg assets/ai-lens-card.svg --html report.html
 ```
+
+Or install directly from GitHub:
+
+```bash
+pip install git+https://github.com/Liuese0/git-ai-lens.git
+```
+
 
 Or install locally as a CLI command:
 
@@ -160,7 +167,7 @@ git-ai-lens [repo] [options]
 
 ## Contributing & Community
 
-Contributions — especially new coding agent detectors, survival-model improvements, and SVG themes — are very welcome! See [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), and [SECURITY.md](SECURITY.md).
+Contributions, especially new coding agent detectors, survival-model improvements, and SVG themes, are very welcome! See [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), and [SECURITY.md](SECURITY.md).
 
 ```bash
 python -m unittest discover -s tests -v
