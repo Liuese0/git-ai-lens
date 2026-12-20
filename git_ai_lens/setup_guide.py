@@ -66,7 +66,7 @@ jobs:
 
       - name: Generate git-ai-lens SVG card
         run: |
-          pip install --quiet git-ai-lens || true
+          pip install --quiet git+https://github.com/Liuese0/git-ai-lens.git
           python -m git_ai_lens --svg assets/ai-lens-card.svg --theme dark
 
       - name: Commit updated SVG card
